@@ -5,6 +5,7 @@ Personal portfolio website presenting my software development experience, educat
 ## Main projects
 
 - [BRICAM](https://github.com/chadrackirabaruta/BRICAM) — Laravel production and sales management system.
+- [ARCHIVIA](https://github.com/chadrackirabaruta/ARCHIVIA) — Evidence-aware AI archival research prototype; in progress.
 - [Web Services and Service-Oriented Architecture](https://github.com/chadrackirabaruta/Web-Services-and-Service-Oriented-Architecture) — Java/Spring Boot group coursework.
 
 ## Technology
