@@ -5,6 +5,8 @@ Personal portfolio website presenting my software development experience, educat
 ## Main projects
 
 - [BRICAM](https://github.com/chadrackirabaruta/BRICAM) — Laravel production and sales management system.
+- [TradeFlow](https://github.com/chadrackirabaruta/tradeflow) — Original Laravel inventory and sales management platform.
+- [Traffic Offence MIS](https://github.com/chadrackirabaruta/Traffic-offence-Mis) — Collaborative traffic offence management application adapted for a portfolio showcase.
 - [ARCHIVIA](https://github.com/chadrackirabaruta/ARCHIVIA) — Evidence-aware AI archival research prototype; in progress.
 - [Web Services and Service-Oriented Architecture](https://github.com/chadrackirabaruta/Web-Services-and-Service-Oriented-Architecture) — Java/Spring Boot group coursework.
 
